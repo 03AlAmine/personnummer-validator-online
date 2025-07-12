@@ -1,0 +1,12 @@
+{
+  "name": "personnummer-validator-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Validate a Swedish personnummer with the Luhn check, read the date of birth and sex, and spot samordningsnummer.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
